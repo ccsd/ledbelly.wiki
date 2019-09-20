@@ -14,6 +14,8 @@
 
 **Always review SQL statements before running against your database.**
 
+> Consider that the accuracy of _alter_tables_ goes down when the number of changes between files goes up. It's best to stay up to date with _master_
+
 # REDUCE LOGS
 `rake reduce_logs` reduces the lines of log files to provide samples of missing data to stream line updating and maintaining the schema.
 
